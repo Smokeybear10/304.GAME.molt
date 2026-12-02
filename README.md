@@ -1,5 +1,7 @@
 # MOLT | Daily Bullet-Hell Escape
 
+**Live demo: [Play on Reddit](https://www.reddit.com/r/molt32_dev/comments/1yb450d/molt_20261202_dodge_the_swarm_stack_upgrades/)**
+
 A daily 6-chamber bullet-hell roguelike built for Reddit Devvit. Dodge enemy volleys, detonate explosive spores, stack upgrades across chambers, and compete on a shared daily leaderboard.
 
 ## Quick Start
@@ -16,7 +18,7 @@ Open http://127.0.0.1:2537 (or http://127.0.0.1:2537/splash.html for the Reddit 
 ```bash
 npm run build
 npx devvit upload
-npx devvit playtest r/body_hop_dev
+npx devvit playtest r/molt32_dev
 ```
 
 ## What It Does

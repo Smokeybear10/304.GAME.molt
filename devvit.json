@@ -1,16 +1,30 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "body-hop",
-  "marketingAssets": { "icon": "assets/icon.png" },
+  "name": "molt32",
+  "marketingAssets": {
+    "icon": "assets/icon.png"
+  },
   "post": {
     "dir": "dist/client",
     "entrypoints": {
-      "default": { "entry": "splash.html", "height": "tall", "inline": true },
-      "game": { "entry": "game.html" }
+      "default": {
+        "entry": "splash.html",
+        "height": "tall",
+        "inline": true
+      },
+      "game": {
+        "entry": "game.html"
+      }
     }
   },
-  "server": { "dir": "dist/server", "entry": "index.cjs" },
-  "permissions": { "redis": true, "reddit": true },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "redis": true,
+    "reddit": true
+  },
   "menu": {
     "items": [
       {
@@ -22,7 +36,9 @@
       }
     ]
   },
-  "triggers": { "onAppInstall": "/internal/install" },
+  "triggers": {
+    "onAppInstall": "/internal/install"
+  },
   "scheduler": {
     "tasks": {
       "daily-post": {
@@ -40,6 +56,11 @@
       }
     }
   },
-  "scripts": { "dev": "npm run watch", "build": "npm run build" },
-  "dev": { "subreddit": "body_hop_dev" }
+  "scripts": {
+    "dev": "npm run watch",
+    "build": "npm run build"
+  },
+  "dev": {
+    "subreddit": "molt32_dev"
+  }
 }

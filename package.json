@@ -1,6 +1,6 @@
 {
-  "name": "molt",
-  "version": "0.1.0",
+  "name": "molt32",
+  "version": "0.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -29,5 +29,7 @@
     "typescript": "7.0.2",
     "vite": "8.3.8"
   },
-  "engines": { "node": ">=24.18.0" }
+  "engines": {
+    "node": ">=24.18.0"
+  }
 }
